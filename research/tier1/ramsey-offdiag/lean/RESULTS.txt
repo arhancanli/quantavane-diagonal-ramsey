@@ -1,0 +1,18 @@
+Recorded build of these exact files (SHA256SUMS), 12 December 2026 (+04:00), Lean v4.35.0, Mathlib v4.35.0
+(rev 56a005855ea17e0b0958f73ec801ae140b0a1679), lean -D maxHeartbeats=4000000, one module at a time (C0-C2 in parallel).
+stdaxioms=1 means `#print axioms` printed exactly [propext, Classical.choice, Quot.sound]; maxrss in bytes.
+
+2026-12-12 02:09:48 RESULT OffdiagDefs rc=0 secs=2 maxrss=424804352 errors=0 stdaxioms=0 axlines=0 sorry=0 native=0 mathlib=0
+2026-12-12 02:10:21 RESULT OffdiagSound rc=0 secs=32 maxrss=1615183872 errors=0 stdaxioms=1 axlines=1 sorry=0 native=0 mathlib=3
+2026-12-12 02:10:26 RESULT OffdiagM_Data rc=0 secs=5 maxrss=669089792 errors=0 stdaxioms=0 axlines=0 sorry=0 native=0 mathlib=0
+2026-12-12 02:10:51 RESULT OffdiagM_C0 rc=0 secs=25 maxrss=1085816832 errors=0 stdaxioms=0 axlines=0 sorry=0 native=0 mathlib=0
+2026-12-12 02:11:23 RESULT OffdiagM_C2 rc=0 secs=57 maxrss=1364033536 errors=0 stdaxioms=0 axlines=0 sorry=0 native=0 mathlib=0
+2026-12-12 02:11:34 RESULT OffdiagM_C1 rc=0 secs=68 maxrss=4807000064 errors=0 stdaxioms=0 axlines=0 sorry=0 native=0 mathlib=0
+2026-12-12 02:12:06 RESULT OffdiagM_Cm rc=0 secs=32 maxrss=5150408704 errors=0 stdaxioms=1 axlines=1 sorry=0 native=0 mathlib=0
+2026-12-12 02:12:15 RESULT OffdiagM rc=0 secs=9 maxrss=1491091456 errors=0 stdaxioms=1 axlines=1 sorry=0 native=0 mathlib=0
+2026-12-12 02:12:16 RESULT OffdiagM_red rc=1 secs=1 maxrss=640843776 errors=1 stdaxioms=0 axlines=0 sorry=0 native=0 mathlib=0 firsterr=:7:69: error
+
+Python regeneration from this folder's data (12 December 2026): gen_lean_wideM.py data/tableA_cfw.json data/tableA_m4.json
+../cert/offdiag_cd3_v1.json OUT printed
+RESULT gen_lean_wide N=558 J0=39 JM=286 CF=816 recs19=247 recsM4=272 bad=[] mono=True pieces=True minmargin19=5.338e-04 minmarginM4=3.878e-05
+and the seven generated files (OffdiagM*.lean) are byte-identical to the ones here.

@@ -1,0 +1,4 @@
+.lake/
+.build/
+*.out
+lake-manifest.json

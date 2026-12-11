@@ -27,6 +27,13 @@ literature and public certificates (read as generously as we could), by 2.8·10�
 the bound of Gupta, Ndiaye, Norin and Wei (arXiv:2407.19026, Theorem 1) by 0.015 to 0.087 on [0.201, 1] (at least 0.012 from 0.165; recomputed from the cell certificates on 20 Nov 2026, correcting the earlier "0.015 to 0.062"). At γ = 1/5 we make no
 claim (Lu and Wang's source is lower there by 1.1·10⁻⁵). Table: `research/tier1/ramsey-offdiag/PROOF.md`, Section 0.
 
+**Update, 12 December 2026 (Chen, Fan and Wang; Lean 4).** Chen, Fan and Wang (arXiv:2612.04894, 3 December 2026)
+prove R(k,k) ≤ (3.4451+o(1))^k, below our 3.4827, and their certificate gives off-diagonal bounds below Theorem O's on
+(0.2725, 1]. On [0.201, 0.2725] Theorem O stays below theirs at every l/k. A Lean 4 theorem (standard axioms only, no
+sorry, no native_decide) checks Theorem O's certificate lines against every line of their certificate, read as
+generously as we can, over the whole interval. The files, the exact statement and what is not in Lean are in
+`research/tier1/ramsey-offdiag/lean/`.
+
 **Theorem O-X8 (off-diagonal, below ratio 1/5; added 20 November 2026).** The same kind of statement from a third
 bank certificate, `certs/certX8-full.json.gz`, whose profiles live on ratios [1/8, 8] instead of [1/5, 5] and whose
 controls all carry Lemma C certificates (the chain of Theorem 1U, no Lemma D): a function Φ on [1/8, 1] (1,751 cells,
@@ -152,7 +159,8 @@ a_GC* = −log x_GC*.
 
 - Outside review: none yet. A paper is in preparation, and we are asking experts to read it.
 - Lean 4: the analytic reduction is not formalised. ZBS's Lean development covers their own theorems, which we do not
-  rely on. A Lean check of the finite certificate layer is planned; the root control of the earlier certificate
+  rely on. The comparison of Theorem O's certificate lines with Chen, Fan and Wang's on [0.201, 0.2725] is checked
+  in Lean 4 (`research/tier1/ramsey-offdiag/lean/`); a Lean check of the bank certificate layer is planned; the root control of the earlier certificate
   certK3 was kernel-checked in EvolvingPrograms' Lean format (`research/tier2/ramsey-zbs/lean/split/`, supplementary,
   not part of the chain).
 
@@ -168,6 +176,7 @@ The folders keep the paths of our lab repository, so that the programs' relative
 | `research/tier2/ramsey-zbs/` | Lemma C and the extended bank (`PROOF.md`), checkers A and B, red controls, the generator (`search/`, proposes data only) |
 | `research/tier2/ramsey-lemma/` | Theorem A and Lemma D (`PROOF.md`, `CERT_DESIGN.md`), the Lemma D certificates and checkers |
 | `research/tier1/ramsey-offdiag/` | Theorems O and O-X8 (`PROOF.md`), their certificates, checkers, red controls and runs |
+| `research/tier1/ramsey-offdiag/lean/` | Lean 4 check of Theorem O against Chen, Fan and Wang's certificate on [0.201, 1] (12 Dec 2026) |
 | `research/tier1/diagonal-next/` | Proposition QR and Theorem GC (proofs, referee reports, the programs behind them, run logs) |
 | `certs/` | the three full bank certificates (gzip) |
 | `PUBLIC_COPY_CHANGES.md` | the files edited for this public copy (status sentences, local paths), with their hashes before and after |
